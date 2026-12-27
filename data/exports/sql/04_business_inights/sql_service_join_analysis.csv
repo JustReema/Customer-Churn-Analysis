@@ -1,0 +1,37 @@
+Service,Status,Churn_Status,Customers,Total_Customers,Percentage_Within_Churn_Status
+DeviceProtection,No,No,1884,5174,36.41
+DeviceProtection,No,Yes,1211,1869,64.79
+DeviceProtection,No internet service,No,1413,5174,27.31
+DeviceProtection,No internet service,Yes,113,1869,6.05
+DeviceProtection,Yes,No,1877,5174,36.28
+DeviceProtection,Yes,Yes,545,1869,29.16
+OnlineBackup,No,No,1855,5174,35.85
+OnlineBackup,No,Yes,1233,1869,65.97
+OnlineBackup,No internet service,No,1413,5174,27.31
+OnlineBackup,No internet service,Yes,113,1869,6.05
+OnlineBackup,Yes,No,1906,5174,36.84
+OnlineBackup,Yes,Yes,523,1869,27.98
+OnlineSecurity,No,No,2037,5174,39.37
+OnlineSecurity,No,Yes,1461,1869,78.17
+OnlineSecurity,No internet service,No,1413,5174,27.31
+OnlineSecurity,No internet service,Yes,113,1869,6.05
+OnlineSecurity,Yes,No,1724,5174,33.32
+OnlineSecurity,Yes,Yes,295,1869,15.78
+StreamingMovies,No,No,1847,5174,35.7
+StreamingMovies,No,Yes,938,1869,50.19
+StreamingMovies,No internet service,No,1413,5174,27.31
+StreamingMovies,No internet service,Yes,113,1869,6.05
+StreamingMovies,Yes,No,1914,5174,36.99
+StreamingMovies,Yes,Yes,818,1869,43.77
+StreamingTV,No,No,1868,5174,36.1
+StreamingTV,No,Yes,942,1869,50.4
+StreamingTV,No internet service,No,1413,5174,27.31
+StreamingTV,No internet service,Yes,113,1869,6.05
+StreamingTV,Yes,No,1893,5174,36.59
+StreamingTV,Yes,Yes,814,1869,43.55
+TechSupport,No,No,2027,5174,39.18
+TechSupport,No,Yes,1446,1869,77.37
+TechSupport,No internet service,No,1413,5174,27.31
+TechSupport,No internet service,Yes,113,1869,6.05
+TechSupport,Yes,No,1734,5174,33.51
+TechSupport,Yes,Yes,310,1869,16.59

@@ -1,0 +1,60 @@
+Contract,TenureGroup,MonthlyChargeSegment,Total_Customers,Churned_Customers,Churn_Rate,Avg_Monthly_Charges
+Month-to-month,0-12 Months,High,214,165,77.1,96.56915887850467
+Month-to-month,0-12 Months,Medium-High,598,403,67.39,79.20811036789297
+Month-to-month,13-24 Months,High,180,101,56.11,97.15027777777777
+Month-to-month,61-72 Months,Low,2,1,50.0,26.5
+Month-to-month,0-12 Months,Medium-Low,664,302,45.48,54.90692771084337
+Month-to-month,13-24 Months,Medium-High,245,109,44.49,81.01469387755101
+Month-to-month,25-48 Months,High,291,127,43.64,99.11202749140892
+Month-to-month,25-48 Months,Medium-High,244,96,39.34,81.38463114754097
+Month-to-month,49-60 Months,High,114,40,35.09,99.56184210526315
+One year,13-24 Months,High,12,4,33.33,99.83749999999999
+One year,0-12 Months,High,6,2,33.33,96.69166666666666
+Month-to-month,0-12 Months,Low,518,154,29.73,22.386196911196908
+Month-to-month,61-72 Months,High,71,21,29.58,101.89154929577465
+Month-to-month,13-24 Months,Medium-Low,198,53,26.77,55.94873737373737
+Month-to-month,49-60 Months,Medium-High,62,15,24.19,82.00403225806451
+One year,49-60 Months,High,139,32,23.02,101.5794964028777
+One year,25-48 Months,High,118,24,20.34,100.11186440677967
+Month-to-month,49-60 Months,Medium-Low,51,10,19.61,53.188235294117646
+One year,61-72 Months,High,171,31,18.13,103.82923976608187
+One year,0-12 Months,Medium-Low,28,5,17.86,55.198214285714286
+Month-to-month,25-48 Months,Medium-Low,185,30,16.22,55.211891891891895
+One year,25-48 Months,Medium-High,109,16,14.68,79.22522935779816
+Two year,49-60 Months,High,49,7,14.29,103.58163265306122
+One year,0-12 Months,Medium-High,7,1,14.29,77.25
+Month-to-month,25-48 Months,Low,82,11,13.41,24.273170731707317
+Month-to-month,13-24 Months,Low,114,15,13.16,23.400438596491227
+One year,13-24 Months,Medium-Low,63,8,12.7,56.37698412698413
+One year,13-24 Months,Medium-High,27,3,11.11,79.92222222222223
+One year,61-72 Months,Medium-High,63,6,9.52,80.46428571428571
+One year,49-60 Months,Medium-Low,78,7,8.97,57.406410256410254
+Month-to-month,61-72 Months,Medium-High,24,2,8.33,83.25833333333334
+One year,25-48 Months,Medium-Low,152,11,7.24,56.16776315789474
+Two year,61-72 Months,High,357,22,6.16,105.24327731092437
+One year,0-12 Months,Low,83,5,6.02,21.354819277108433
+Two year,25-48 Months,High,34,2,5.88,102.96617647058824
+One year,49-60 Months,Medium-High,56,3,5.36,79.52410714285715
+One year,49-60 Months,Low,48,2,4.17,22.197916666666668
+Two year,61-72 Months,Medium-Low,156,5,3.21,58.325
+One year,25-48 Months,Low,139,4,2.88,22.352877697841727
+Two year,25-48 Months,Medium-High,35,1,2.86,79.36714285714285
+Two year,49-60 Months,Low,117,3,2.56,21.532478632478632
+Two year,25-48 Months,Medium-Low,43,1,2.33,55.019767441860466
+One year,61-72 Months,Medium-Low,50,1,2.0,56.957
+Two year,61-72 Months,Medium-High,225,4,1.78,81.76666666666667
+Two year,49-60 Months,Medium-Low,60,1,1.67,58.917500000000004
+Two year,25-48 Months,Low,162,2,1.23,21.30493827160494
+One year,13-24 Months,Low,95,1,1.05,20.351578947368424
+Two year,61-72 Months,Low,248,0,0.0,22.559274193548386
+Two year,13-24 Months,Low,67,0,0.0,22.03955223880597
+Two year,0-12 Months,Low,51,0,0.0,21.311764705882354
+Two year,49-60 Months,Medium-High,51,0,0.0,80.49705882352941
+One year,61-72 Months,Low,29,0,0.0,22.596551724137928
+Two year,13-24 Months,Medium-Low,15,0,0.0,51.3
+Two year,0-12 Months,Medium-Low,12,0,0.0,52.979166666666664
+Month-to-month,61-72 Months,Medium-Low,11,0,0.0,53.63636363636363
+Month-to-month,49-60 Months,Low,7,0,0.0,28.578571428571426
+Two year,13-24 Months,Medium-High,6,0,0.0,78.96666666666667
+Two year,0-12 Months,Medium-High,5,0,0.0,76.34
+Two year,13-24 Months,High,2,0,0.0,93.82499999999999

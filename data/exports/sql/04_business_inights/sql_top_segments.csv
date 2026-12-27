@@ -1,0 +1,21 @@
+Contract,TenureGroup,MonthlyChargeSegment,Total_Customers,Churned_Customers,Churn_Rate,Segment_Rank
+Month-to-month,0-12 Months,High,214,165,77.1,1
+Month-to-month,0-12 Months,Medium-High,598,403,67.39,2
+Month-to-month,13-24 Months,High,180,101,56.11,3
+Month-to-month,0-12 Months,Medium-Low,664,302,45.48,4
+Month-to-month,13-24 Months,Medium-High,245,109,44.49,5
+Month-to-month,25-48 Months,High,291,127,43.64,6
+Month-to-month,25-48 Months,Medium-High,244,96,39.34,7
+Month-to-month,49-60 Months,High,114,40,35.09,8
+Month-to-month,0-12 Months,Low,518,154,29.73,9
+Month-to-month,61-72 Months,High,71,21,29.58,10
+Month-to-month,13-24 Months,Medium-Low,198,53,26.77,11
+Month-to-month,49-60 Months,Medium-High,62,15,24.19,12
+One year,49-60 Months,High,139,32,23.02,13
+One year,25-48 Months,High,118,24,20.34,14
+Month-to-month,49-60 Months,Medium-Low,51,10,19.61,15
+One year,61-72 Months,High,171,31,18.13,16
+Month-to-month,25-48 Months,Medium-Low,185,30,16.22,17
+One year,25-48 Months,Medium-High,109,16,14.68,18
+Two year,49-60 Months,High,49,7,14.29,19
+Month-to-month,25-48 Months,Low,82,11,13.41,20

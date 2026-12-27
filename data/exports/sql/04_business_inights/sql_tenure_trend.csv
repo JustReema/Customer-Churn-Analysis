@@ -1,0 +1,6 @@
+TenureGroup,Total_Customers,Churn_Rate,Previous_Churn_Rate,Rate_Change
+0-12 Months,2186,47.44,,
+13-24 Months,1024,28.71,47.44,-18.73
+25-48 Months,1594,20.39,28.71,-8.32
+49-60 Months,832,14.42,20.39,-5.97
+61-72 Months,1407,6.61,14.42,-7.81

@@ -1,0 +1,11 @@
+Metric,Value
+Total Rows,7043
+Total Columns,28
+Missing Values,0
+Duplicate Rows,0
+Duplicate Customer IDs,0
+Unique Customers,7043
+Churned Customers,1869
+Retained Customers,5174
+TotalServices Min,1
+TotalServices Max,8
